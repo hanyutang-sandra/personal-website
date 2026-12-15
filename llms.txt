@@ -1,0 +1,20 @@
+# Hanyu Tang
+
+> Portfolio of Hanyu Tang, a senior software engineer focused on iOS, privacy, consumer products, and cross-platform development.
+
+This site contains first-person professional case studies and selected personal projects. Hanyu currently works at DuckDuckGo and previously worked at Yelp.
+
+## Primary pages
+
+- [Portfolio](https://hanyutang-sandra.site/): An index of selected work.
+- [About](https://hanyutang-sandra.site/about): Biography, professional focus, and contact links.
+- [DuckDuckGo projects](https://hanyutang-sandra.site/projects/ddg): Privacy-preserving instrumentation and cross-platform work.
+- [Yelp projects](https://hanyutang-sandra.site/projects/yelp): Consumer iOS features, accessibility, performance, and observability.
+- [CMU and HMH project](https://hanyutang-sandra.site/projects/hmh): An interactive language-learning capstone project.
+- [Personal projects](https://hanyutang-sandra.site/projects/personal): Selected independent web projects.
+- [Blog](https://blog.hanyutang-sandra.site): Longer-form writing and project reflections.
+
+## Public profiles
+
+- [LinkedIn](https://www.linkedin.com/in/hanyutang-sandra/)
+- [GitHub](https://github.com/hanyutang-sandra)
