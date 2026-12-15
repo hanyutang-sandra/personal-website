@@ -9,7 +9,7 @@ function DDG() {
 
     return (
         <>
-            <T.PageHeader bgColor="bg-ddg-orange" src='/ddg_logo_text.png' />
+            <T.PageHeader bgColor="bg-ddg-orange" src='/ddg_logo_text.png' title="DuckDuckGo projects" alt="DuckDuckGo" />
 
             <T.IntroSection src='/ddg_logo.png' alt="DuckDuckGo Logo" text={C.introSection} />
 
@@ -20,7 +20,7 @@ function DDG() {
                     <T.SectionTitle title='Platform Improvements'/>
                     
                     <T.SingleProjectBlockReversed>
-                        <T.SideImgHorizontal src='/grafana-sample.png' />
+                        <T.SideImgHorizontal src='/grafana-sample.png' alt="Sample product analytics dashboard" />
                         <T.Paragraph text={C.instrumentation}/>
                     </T.SingleProjectBlockReversed>
                 </T.SingleSectionBlockDark>
