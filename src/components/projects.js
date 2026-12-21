@@ -13,7 +13,9 @@ function Projects() {
                 <div className="ddg bg-ddg-orange flex flex-col items-center justify-center content-center min-h-[300px] sm:min-h-[400px] h-full w-full rounded-xl hover:bg-ddg-orange-light p-4">
                     <Image src="/ddg_logo.png" width="120" height="120" alt="DuckDuckGo logo" className="h-auto w-20 sm:w-28 items-center justify-center content-center"></Image>
                     <h2 className="sr-only">DuckDuckGo projects</h2>
-                    <p className="pt-8 sm:pt-12 text-sm sm:text-base font-light text-center text-gray-50 px-2">Highlights from my role as Senior Software Engineer @ DuckDuckGo, leading development across mobile platforms.</p>
+                    <p className="pt-8 sm:pt-12 text-sm sm:text-base font-light text-center text-gray-50 px-2">
+                        Highlights from my current role as Senior Software Engineer and Technical DRI (Apple Subscriptions) @ DuckDuckGo, leading subscription strategy and execution across iOS and macOS.
+                    </p>
                 </div>
             </Link>
 
